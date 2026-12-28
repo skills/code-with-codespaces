@@ -1,10 +1,11 @@
 {
   "configurations": [
+    
     {
       "name": "Launch Python",
       "type": "debugpy",
       "request": "launch",
-      "program": "src/hello.py",
+      "program": "src/hello dani.py",
       "console": "integratedTerminal"
     }
   ]

@@ -1,0 +1,19 @@
+name: Node Build
+
+on: [push]
+
+jobs:
+  mainbuild:
+    runs-on: ${{ matrix.os }}
+
+    strategy:
+      matrix:
+        node-version: [24.x]
+        os: [windows-latest]
+
+    steps:
+      - uses: actions/checkout@v6
+      - name: Run node.js on latest Windows
+        uses: actions/setup-node@v6
+        with:
+          node-version: ${{ matrix.node-version }}
