@@ -18,4 +18,4 @@ rl.question("Digite o número para ver a tabuada: ", (entrada) => {
   }
 
   rl.close();
-});
+}); //adicionando comentarios para testar a branch
